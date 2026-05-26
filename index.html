@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConsultingPro - Cultural Intelligence For Global Success</title>
+  <script src="tailwind.css"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary-blue': '#1a56db',
+            'dark-blue': '#0f3e8d',
+            'light-blue': '#e6f0ff',
+            'gray-light': '#f8fafc'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-sans text-gray-800">
+  <!-- Navigation -->
+  <header class="bg-white py-4 border-b border-gray-200 sticky top-0 z-50">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <div class="font-bold text-lg">
+        <a href="#"><img class="logo" src="assets/logo.png" alt="" srcset=""></a>
+      </div>
+
+      <div class="hidden md:flex items-center lg:space-x-6 md:space-x-4">
+        <nav class="flex lg:space-x-6 md:space-x-4">
+          <a href="#mission" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Mission</a>
+          <a href="#approach" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Aproach</a>
+          <a href="#challenges" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Challenges</a>
+          <a href="#framework" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Framework</a>
+          <a href="#services" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Services</a>
+          <a href="#founder" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Founder</a>
+        </nav>
+        <a href="#contact" class="bg-[linear-gradient(135deg,_#1a56db,_#3b82f6)] hover:bg-[linear-gradient(135deg,_#3b82f6,_#1a56db)] 
+          text-white px-4 py-2 rounded 
+          lg:text-md md:text-sm font-medium 
+          transition duration-800 ease-in 
+          hover:-translate-y-[4px]
+          hover:shadow-lg">Contact
+          Us</a>
+      </div>
+
+      <button id="mobile-menu-button" class="md:hidden text-gray-600">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden bg-white w-full py-4 px-6 mt-2 border-t border-gray-100">
+      <div class="flex flex-col space-y-4">
+        <a href="#mission" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Mission</a>
+        <a href="#approach" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Approach</a>
+        <a href="#challenges" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Challenges</a>
+        <a href="#framework" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Framework</a>
+        <a href="#services" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Services</a>
+        <a href="#founder" class="lg:text-md md:text-sm text-gray-600 hover:text-primary-blue">Founder</a>
+        <a href="#contact" class="bg-[linear-gradient(135deg,_#1a56db,_#3b82f6)] hover:bg-[linear-gradient(135deg,_#3b82f6,_#1a56db)] 
+          text-white px-4 py-2 rounded 
+          lg:text-md md:text-sm font-medium 
+          transition duration-800 ease-in 
+          hover:-translate-y-[4px]
+          hover:shadow-lg">Contact
+          Us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="container mx-auto px-6">
+      <!-- Replace with your background video -->
+      <video class="hero-video" autoplay muted loop>
+        <source src="./assets/hero.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="text-3xl lg:text-5xl  font-bold mb-6 lh-1">Cultural Intelligence <span>For Global Success</span>
+          </h1>
+          <p class=" ">
+            GSConsultancy aligns business with cultural realities—decoding local dynamics to build trust,
+            reduce friction, and drive clarity, connection, and ROI.
+          </p>
+          <a href="#growth" class="button">Drive Confident Growth</a>
+        </div>
+        <div class="hero-image">
+          <!-- <img src="your-image.png" alt="Team Meeting"> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Our Core Mission -->
+  <section id="mission" class="lg:py-24 md:py-15 py-8 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center lg:mb-20 md:mb-15 mb-8">
+        <div class="w-32 md:w-52 h-1 md:h-2 bg-primary-blue mx-auto mb-3 md:mb-5 rounded"></div>
+        <h2 class=" text-2xl md:text-3xl lg:text-5xl font-bold mb-2">Our Core <span
+            class="text-blue-600">Mission</span>
+        </h2>
+      </div>
+
+      <div class="flex flex-col md:flex-row gap-12">
+        <div class="md:w-1/2">
+          <img src="./assets/Global Business Collaboration.png" alt="Team meeting"
+            class="rounded-lg shadow-lg w-full h-auto">
+        </div>
+        <div class="md:w-1/2 m-auto">
+          <p class=" max-w-3xl mx-auto lg:text-xl md:text-lg text-base text-gray-600 mb-6">Success in global
+            markets
+            isn't just about
+            strategy—it's about cultural precision. Deals falter not from flawed plans, but from misread expectations,
+            mismatched behaviors, and unseen friction.</p>
+          <div class="bg-[#eff6ff] p-6 rounded-lg shadow-md flex flex-col justify-center">
+            <div class="mb-0">
+              <h3 class=" text-4xl font-bold md:text-[#20293A] text-[#1C56DC] md:flex block mb-2">+30%
+                <span class="text-[#20293A] md:pl-2 pl-0">Improvement</span>
+              </h3>
+              <p class=" text-gray-600  text-sm md:text-base">In cross-cultural team performance and collaboration
+                efficiency after
+                implementing our strategies.</p>
+            </div>
+            <!-- <div>
+              <h3 class="text-2xl font-bold text-blue-600 mb-2">Global Success Rate</h3>
+             <p class=" text-gray-600  text-sm md:text-base">Over 200+ successful international market entries guided by our cultural
+                intelligence framework.</p>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Approach -->
+  <section id="approach" class="section-gray">
+    <div class="md:mx-0 lg:pl-10 md:pl-6 flex flex-col md:flex-row">
+      <div class="md:w-1/2 lg:py-24 md:py-15 py-8 container px-6 mx-auto md:px-0">
+        <h2 class=" lg:text-3xl text-2xl font-bold text-gray-800 mb-4">Our Approach</h2>
+        <p class=" text-gray-600 mb-10">We bring cultural precision to global strategy—translating local insight
+          into
+          real-world business results.</p>
+
+        <!-- Cultural Insight -->
+        <div class="mb-8 flex bg-white overflow-hidden approach-card">
+          <!-- <div class="w-1 bg-primary-blue"></div> -->
+          <div class="flex p-4 items-start border-l-4 border-transparent">
+            <div class="bg-blue-50 p-3 rounded-md mr-4">
+              <img class="w-full h-12 object-cover" src="./assets/icons/31.png" alt="Approach" srcset="">
+            </div>
+            <div>
+              <h3 class=" md:text-xl text-base font-bold text-gray-800 mb-1">Cultural Insight</h3>
+              <p class=" text-gray-600 text-sm md:text-base">We uncover unspoken dynamics that shape local
+                decision-making.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Strategic Alignment -->
+        <div class="mb-8 flex bg-white overflow-hidden approach-card">
+          <div class="w-1 bg-transparent"></div>
+          <div class="flex p-4 items-start">
+            <div class="bg-blue-50 p-3 rounded-md mr-4">
+              <img class="w-12 h-12" src="./assets/icons/32.png" alt="" srcset="">
+            </div>
+            <div>
+              <h3 class=" md:text-xl text-base font-bold text-gray-800 mb-1">Strategic Alignment</h3>
+              <p class=" text-gray-600 text-sm md:text-base">We translate your vision into locally relevant
+                pathways.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Building -->
+        <div class="mb-8 flex bg-white overflow-hidden approach-card">
+          <div class="w-1 bg-transparent"></div>
+          <div class="flex p-4 items-start">
+            <div class="bg-blue-50 p-3 rounded-md mr-4">
+              <img class="w-12 h-12" src="./assets/icons/33.png" alt="" srcset="">
+            </div>
+            <div>
+              <h3 class=" md:text-xl text-base font-bold text-gray-800 mb-1">Trust Building</h3>
+              <p class=" text-gray-600 text-sm md:text-base">We align teams, partners, and messaging with cultural
+                expectations.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Measurable Impact -->
+        <div class="flex bg-white overflow-hidden approach-card">
+          <div class="w-1 bg-transparent"></div>
+          <div class="flex p-4 items-start">
+            <div class="bg-blue-50 p-3 rounded-md mr-4">
+              <img class="w-12 h-12" src="./assets/icons/34.png" alt="" srcset="">
+            </div>
+            <div>
+              <h3 class=" md:text-xl text-base font-bold text-gray-800 mb-1">Measurable Impact</h3>
+              <p class=" text-gray-600 text-sm md:text-base">We deliver ROI through culturally intelligent
+                execution.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:w-1/2">
+        <img class="md:h-full h-[20rem] w-full object-cover" src="./assets/our-approach.png">
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Expansion Challenges -->
+  <section id="challenges" class="lg:pt-24 md:pt-15 pt-8 md:pb-20 pb-10 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center lg:mb-20 md:mb-15 mb-8">
+        <div class="w-32 md:w-52 h-1 md:h-2 bg-primary-blue mx-auto mb-3 md:mb-5 rounded"></div>
+        <h2 class=" text-xl sm:text-2xl md:text-3xl lg:text-5xl font-bold mb-2">The Global Expansion <span
+            class="text-blue-600">Challenges</span></h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div
+          class="card-challenge border border-gray-200 p-6 rounded-lg shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in transition">
+          <div class="bg-white p-3 rounded-full card_icon mr-4 flex items-center justify-center mb-4">
+            <img src="./assets/icons/message.svg" alt="Cultural Gap" srcset="" height="30px" width="30px">
+          </div>
+          <!-- <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-4">
+            <i class="fas fa-language text-blue-600"></i>
+          </div> -->
+          <h3 class=" md:text-lg text-base font-bold mb-2">Communication Barriers</h3>
+          <p class=" text-gray-600  text-sm md:text-base">Misunderstandings due to language and non-verbal
+            communication
+            differences</p>
+        </div>
+
+        <div
+          class="card-challenge border border-gray-200 p-6 rounded-lg shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in transition">
+          <div class="bg-white p-3 rounded-full card_icon mr-4 flex items-center justify-center mb-4">
+            <img src="./assets/icons/dec_making.svg" alt="Cultural Gap" srcset="" height="30px" width="30px">
+          </div>
+          <h3 class=" md:text-lg text-base font-bold mb-2">Decision-making Differences</h3>
+          <p class=" text-gray-600  text-sm md:text-base">Variations in hierarchy, consensus, and authority across
+            cultures.</p>
+        </div>
+
+        <div
+          class="card-challenge border border-gray-200 p-6 rounded-lg shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in transition">
+          <div class="bg-white p-3 rounded-full card_icon mr-4 flex items-center justify-center mb-4">
+            <img src="./assets/icons/negotiation.svg" alt="Cultural Gap" srcset="" height="30px" width="30px">
+          </div>
+          <h3 class=" md:text-lg text-base font-bold mb-2">Business Etiquette Variations</h3>
+          <p class=" text-gray-600  text-sm md:text-base">Different expectations for meetings, negotiations, and
+            relationship building</p>
+        </div>
+
+        <div
+          class="card-challenge border border-gray-200 p-6 rounded-lg shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in transition">
+          <div class="bg-white p-3 rounded-full card_icon mr-4 flex items-center justify-center mb-4">
+            <img src="./assets/icons/culture.svg" alt="Cultural Gap" srcset="" height="30px" width="30px">
+          </div>
+          <h3 class=" md:text-lg text-base font-bold mb-2">Cultural Value Conflicts</h3>
+          <p class=" text-gray-600  text-sm md:text-base">Clashes in fundamental beliefs about time,
+            relationships, and
+            business practices</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cultural Impact Statistics -->
+  <section class="md:pb-15 pb-8">
+    <div class="container mx-auto px-6">
+      <div class="text-center md:mb-20 mb-10">
+        <h3 class=" lg:text-4xl md:text-3xl text-2xl text-[#20293A] font-bold mb-0">Cultural Impact Statistics
+        </h3>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 lg:mb-12 md:mb-10 mb-8">
+        <div
+          class="bg-[#F6F6F6] border border-[#E3E3E3] py-12 px-8 rounded-lg shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in text-center">
+          <h3 class=" lg:text-6xl md:text-4xl text-3xl font-bold text-[#20293A] mb-2">70%</h3>
+          <h3 class=" text-[#20293A] text-xl font-medium">International Business Failures</h3>
+          <p class=" text-[#054BD0] text-base font-medium">Stem from cultural differences</p>
+          <p class=" mt-6 text-[#545964] text-xs">LinkedIn/Infographics Insights Survey 2024</p>
+        </div>
+
+        <div
+          class="bg-[#F6F6F6] border border-[#E3E3E3] py-12 px-8 rounded-lg shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in text-center">
+          <h3 class=" lg:text-6xl md:text-4xl text-3xl font-bold text-[#20293A] mb-2">94%</h3>
+          <h3 class=" text-[#20293A] text-lg font-medium">Organizational Culture</h3>
+          <p class=" text-[#054BD0] text-base font-medium">of executives say it's key to success</p>
+          <p class=" mt-6 text-[#545964] text-xs">Deloitte Global Human Capital Trends</p>
+        </div>
+
+        <div
+          class="bg-[#F6F6F6] border border-[#E3E3E3] py-12 px-8 rounded-lg shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in text-center">
+          <h3 class=" lg:text-6xl md:text-4xl text-3xl font-bold text-[#20293A] mb-2">35%</h3>
+          <h3 class=" text-[#20293A] text-lg font-medium">Diverse Leadership</h3>
+          <p class=" text-[#054BD0] text-base font-medium">Drives higher performance</p>
+          <p class=" mt-6 text-[#545964] text-xs">McKinsey Diversity Wins Report</p>
+        </div>
+      </div>
+
+      <div class="bg-[#D4E3FF] p-5 rounded-lg sm:flex block items-center justify-center text-center">
+        <h3 class=" text-4xl text-[#033CA8] font-bold">3x </h3>
+        <p class=" text-sm font-medium text-[#20293A] mt-1 mb-0 sm:pl-2">Higher success rate for companies using
+          cultural
+          intelligence</p>
+      </div>
+
+      <div class="w-full md:w-[90%] xl:w-[85%] mx-auto lg:mt-12 md:mt-10 mt-8 bg-white rounded-lg">
+        <blockquote class=" text-[#20293A] xl:text-4xl md:text-2xl sm:text-xl text-lg">
+          "Culture eats strategy for breakfast. Understanding cultural nuances is not optional—it's fundamental to
+          global business success."
+          <footer class="text-[#20293A] text-lg text-end mt-2 font-medium">— Peter Drucker</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- MPCP Framework -->
+  <section id="framework" class="py-8 md:py-15 lg:py-24 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center lg:mb-20 md:mb-15 mb-8">
+        <div class="w-32 md:w-52 h-1 md:h-2 bg-primary-blue mx-auto mb-3 md:mb-5 rounded"></div>
+        <h2 class=" text-xl sm:text-2xl md:text-3xl lg:text-5xl font-bold mb-2">Our <span
+            class="text-blue-600">MPCB<sup class="font-medium">TM</sup></span> Framework</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div
+          class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+          <div class="relative">
+            <img src="./assets/m.png" alt="Mapping" class="w-full h-48 object-cover">
+            <!-- Gradient Overlay -->
+            <div
+              class="absolute inset-0 bg-[linear-gradient(to_top,_#191919,_transparent)] flex flex-col justify-end p-4">
+              <h2 class=" text-white lg:text-5xl md:text-3xl text-xl font-bold">M</h2>
+              <p class=" text-white md:text-lg text-sm">Market Intelligence</p>
+            </div>
+          </div>
+          <div class="p-6">
+            <ul class="space-y-2 text-gray-600">
+              <li class=" flex items-start text-base md:mb-4 mb-3 font-medium">
+                Data-driven cultural mapping to identify behavioral patterns and decision-making frameworks.
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Cultural friction mapping
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Stakeholder expectations
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Decision pattern assessment
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Cultural gap quantification
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+          <div class="relative">
+            <img src="./assets/p.png" alt="Mapping" class="w-full h-48 object-cover">
+            <!-- Gradient Overlay -->
+            <div
+              class="absolute inset-0 bg-[linear-gradient(to_top,_#191919,_transparent)] flex flex-col justify-end p-4">
+              <h2 class="text-white lg:text-5xl md:text-3xl text-xl font-bold">P</h2>
+              <p class=" text-white md:text-lg text-sm">People Alignment</p>
+            </div>
+          </div>
+          <div class="p-6">
+            <!-- <h3 class="text-xl font-bold mb-4">P - Planning</h3> -->
+            <ul class="space-y-2 text-[#20293A]">
+              <li class=" flex items-start text-base md:mb-4 mb-3 font-medium">
+                Implementation of tailored strategies that align cultural insights with business outcomes.
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Cultural alignment frameworks
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Adaptive strategy development
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Results measurement
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Implementation roadmaps
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+          <div class="relative">
+            <img src="./assets/cultural-bridge.png" alt="Mapping" class="w-full h-48 object-cover">
+            <!-- Gradient Overlay -->
+            <div
+              class="absolute inset-0 bg-[linear-gradient(to_top,_#191919,_transparent)] flex flex-col justify-end p-4">
+              <h2 class=" text-white lg:text-5xl md:text-3xl text-xl font-bold">C</h2>
+              <p class=" text-white md:text-lg text-sm">Cultural Bridge-Building</p>
+            </div>
+          </div>
+          <div class="p-6">
+            <ul class="space-y-2 text-gray-600">
+              <li class=" flex items-start text-base md:mb-4 mb-3 font-medium">
+                Techniques for creating authentic connections and building trust across cultures.
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Relationship building
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Trust acceleration methods
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Cultural mediation
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Negotiation frameworks
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+          <div class="relative">
+            <img src="./assets/bussiness.png" alt="Mapping" class="w-full h-48 object-cover">
+            <!-- Gradient Overlay -->
+            <div
+              class="absolute inset-0 bg-[linear-gradient(to_top,_#191919,_transparent)] flex flex-col justify-end p-4">
+              <h2 class=" text-white lg:text-5xl md:text-3xl text-xl font-bold">B</h2>
+              <p class=" text-white md:text-lg text-sm">Business Integration</p>
+            </div>
+          </div>
+          <div class="p-6">
+            <ul class="space-y-2 text-gray-600">
+              <li class=" flex items-start text-base md:mb-4 mb-3 font-medium">
+                Implementation of tailored strategies that align cultural insights with business outcomes.
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Cultural alignment frameworks
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Adaptive strategy development
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Results measurement
+              </li>
+              <li class=" flex items-start text-sm">
+                <svg class="h-5 w-5 text-[#002D83] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+                Implementation roadmaps
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Framework Benefits -->
+      <div class="">
+        <h3 class="text-2xl lg:text-3xl font-bold lg:mb-15 md:mb-10 mb-6">Framework Benefits</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div
+            class="bg-gray-50 rounded-lg lg:p-8 md:p-6 p-4 shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in-out">
+            <ul class="space-y-3 list-disc pl-7 marker:text-[#1a56db]">
+              <li class=" lg:text-xl md:text-lg text-base">
+                <span>Align teams across borders</span>
+              </li>
+              <li class=" lg:text-xl md:text-lg text-base">
+                <span>Secure stakeholder trust</span>
+              </li>
+              <li class=" lg:text-xl md:text-lg text-base">
+                <span>Accelerate market entry</span>
+              </li>
+              <li class=" lg:text-xl md:text-lg text-base">
+                <span>Maximize ROI</span>
+              </li>
+            </ul>
+          </div>
+          <div
+            class="bg-gray-50 rounded-lg lg:p-8 md:p-6 p-4 shadow-md hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+            <h4 class=" font-medium primary-blue text-lg lg:mb-8 mb-6">Companies using our MPCB<sup
+                class="font-medium">TM</sup>
+              framework report</h4>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+              <div>
+                <h4 class=" text-3xl lg:text-5xl font-bold mb-4 lh-1">52%</h4>
+                <p class=" text-base md:text-lg">higher team alignment across regions</p>
+              </div>
+              <div>
+                <h4 class=" text-3xl lg:text-5xl font-bold mb-4 lh-1">28%</h4>
+                <p class=" text-base md:text-lg">faster implementation timelines</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Specialized Services -->
+  <section id="services" class="py-8 md:py-15 lg:py-24 bg-[#eff6ff]">
+    <div class="container mx-auto px-6">
+      <div class="text-center md:mb-15 mb-8">
+        <div class="w-32 md:w-52 h-1 md:h-2 bg-primary-blue mx-auto mb-3 md:mb-5 rounded"></div>
+        <h2 class=" text-2xl md:text-3xl lg:text-5xl font-bold mb-6">Our Specialized <span
+            class="text-blue-600">Services</span></h2>
+        <p class=" font-base pb-5">Creating value through precise culture gap analysis and strategic adjustment to
+          maximize your global potential.</p>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div
+          class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+          <div class="flex items-start items-center lg:mb-6 mb-4">
+            <div class="bg-blue-100 p-3 rounded-full card_icon mr-4 flex items-center justify-center">
+              <img src="./assets/icons/cult_gap.svg" alt="Cultural Gap" srcset="" height="30px" width="30px">
+            </div>
+            <h3 class=" lg:text-xl md:text-lg text-base font-bold">Cultural Gap Analysis & Market Intelligence</h3>
+          </div>
+          <p class=" text-gray-600 md:text-base text-sm mb-4">We provide comprehensive data-driven cultural
+            intelligence that identifies gaps
+            between your organization's current practices and local market expectations.</p>
+          <div class="md:flex items-center mb-4">
+            <p class=" bg-[#f9fafb] rounded px-3 py-2 inline-block md:text-base text-sm mr-2 md:mb-0 mb-2">
+              Cultural
+              friction mapping</p>
+            <p class=" bg-[#f9fafb] rounded px-3 py-2 inline-block md:text-base text-sm">Market-readiness
+              assessments</p>
+          </div>
+          <p class=" lg:text-lg text-base">Customer Insight: <b>Up to 37% faster market entry</b></p>
+        </div>
+        <div
+          class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+          <div class="flex items-start items-center lg:mb-6 mb-4">
+            <div class="bg-blue-100 p-3 rounded-full card_icon mr-4 flex items-center justify-center">
+              <img src="./assets/icons/cross_cultural.svg" alt="Cultural Gap" srcset="" height="30px" width="30px">
+            </div>
+            <h3 class=" lg:text-xl md:text-lg text-base font-bold">Cross-Cultural Team Alignment</h3>
+          </div>
+          <p class=" text-gray-600 md:text-base text-sm mb-4">We help organizations build cohesive teams across
+            cultural boundaries by
+            aligning communication styles, expectations, and working methods.</p>
+          <div class="md:flex items-center mb-4">
+            <p class=" bg-[#f9fafb] rounded px-3 py-2 inline-block md:text-base text-sm mr-2 md:mb-0 mb-2">Team
+              integration workshops</p>
+            <p class=" bg-[#f9fafb] rounded px-3 py-2 inline-block md:text-base text-sm">Communication protocols
+            </p>
+          </div>
+          <p class=" lg:text-lg text-base">Customer Insight: <b>52% higher team productivity</b></p>
+        </div>
+        <div
+          class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+          <div class="flex items-start items-center lg:mb-6 mb-4">
+            <div class="bg-blue-100 p-3 rounded-full card_icon mr-4 flex items-center justify-center">
+              <img src="./assets/icons/negotiation.svg" alt="Cultural Gap" srcset="" height="30px" width="30px">
+            </div>
+            <h3 class=" lg:text-xl md:text-lg text-base font-bold">Partnership & Negotiation Strategy</h3>
+          </div>
+          <p class=" text-gray-600 md:text-base text-sm mb-4">We develop culturally intelligent approaches to
+            building and maintaining
+            partnerships across borders, with frameworks for successful negotiations.</p>
+          <div class="md:flex items-center mb-4">
+            <p class=" bg-[#f9fafb] rounded px-3 py-2 inline-block md:text-base text-sm mr-2 md:mb-0 mb-2">
+              Negotiation
+              playbooks</p>
+            <p class=" bg-[#f9fafb] rounded px-3 py-2 inline-block md:text-base text-sm">Partnership frameworks
+            </p>
+          </div>
+          <p class=" lg:text-lg text-base">Customer Insight: <b>68% higher partnership success rate</b></p>
+        </div>
+        <div
+          class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition hover:-translate-y-[3px] hover:shadow-xl transition duration-500 ease-in">
+          <div class="flex items-start items-center lg:mb-6 mb-4">
+            <div class="bg-blue-100 p-3 rounded-full card_icon mr-4 flex items-center justify-center">
+              <img src="./assets/icons/cul_intelligence.svg" alt="Cultural Gap" srcset="" height="h-auto"
+                width="w-auto">
+            </div>
+            <h3 class=" lg:text-xl md:text-lg text-base font-bold">Cultural Intelligence Training</h3>
+          </div>
+          <p class=" text-gray-600 md:text-base text-sm mb-4">We deliver customized training programs that equip
+            your teams with the cultural
+            intelligence needed to navigate global business environments effectively.</p>
+          <div class="md:flex items-center mb-4">
+            <p class=" bg-[#f9fafb] rounded px-3 py-2 inline-block md:text-base text-sm mr-2 md:mb-0 mb-2">
+              Executive
+              coaching</p>
+            <p class=" bg-[#f9fafb] rounded px-3 py-2 inline-block md:text-base text-sm">Team workshops</p>
+          </div>
+          <p class=" lg:text-lg text-base">Customer Insight: <b>45% improved cross-cultural communication</b></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet Our Founder -->
+  <section id="founder" class="py-8 md:py-15 lg:py-24 section-gray">
+    <div class="container mx-auto px-6">
+      <div class="w-32 md:w-52 h-1 md:h-2 bg-primary-blue mx-auto mb-3 md:mb-5 rounded"></div>
+      <h2 class=" text-xl sm:text-2xl md:text-3xl lg:text-5xl font-bold font-bold text-center lg:mb-20 md:mb-15 mb-8">
+        Meet Our <span class="text-blue-600">Founder</span></h2>
+
+      <div class="flex flex-col md:flex-row gap-8 lg:gap-10">
+        <div class="md:w-1/4">
+          <img src="./assets/founder-gadi.png" alt="John Smith" class="w-full founder-img">
+
+          <div class="mt-4">
+            <h3 class=" text-xl text-center font-bold">Gadi Sznajder</h3>
+            <p class=" text-gray-600 text-lg text-center
+             lg:mb-8 mb-4">Founder & CEO</p>
+
+            <div class="flex space-x-4 lg:space-x-8 justify-center">
+              <a href="#" class="hover:text-blue-800">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="#" class="hover:text-blue-800">
+                <i class="fas fa-globe"></i>
+              </a>
+              <a href="#" class="hover:text-blue-800">
+                <i class="fas fa-location-dot"></i>
+              </a>
+              <a href="#" class="hover:text-blue-800">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:w-3/4 lg:pl-4">
+          <p class=" md:text-2xl text-xl font-bold mb-2">Sales & Business Development Expert</p>
+          <p class=" text-lg lg:mb-8 mb-6"><span class="primary-blue font-bold">20+ years</span> at the
+            intersection of
+            automotive and technology</p>
+          <p class=" text-sm text-gray-600 lg:mb-8 mb-6">For over two decades, Gadi has thrived at the
+            intersection of
+            automotive and technology, turning complex challenges into growth opportunities. As a VP Sales and Business
+            Development Consultant, he drives strategic success for startups and global corporations, specializing in
+            Sales, Marketing, and international scaling.</p>
+          <div class="lg:mb-8 mb-6">
+            <h4 class="font-bold text-lg mb-4 primary-blue">Expertise Highlights</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <ul class="space-y-3 list-disc pl-7 marker:text-[#1a56db]">
+                <li class=" lg:text-xl md:text-lg text-base">
+                  <p class=" text-base font-medium mb-2">Global Expansion</p>
+                  <p class=" text-sm text-gray-600">Strategic market entry & cross-cultural business</p>
+                </li>
+                <li class=" lg:text-xl md:text-lg text-base">
+                  <p class=" text-base font-medium mb-2">Business Development</p>
+                  <p class=" text-sm text-gray-600">Revenue growth & market expansion strategies</p>
+                </li>
+              </ul>
+              <ul class="space-y-3 list-disc pl-7 marker:text-[#1a56db]">
+                <li class=" lg:text-xl md:text-lg text-base">
+                  <p class=" text-base font-medium mb-2">Strategic Partnerships</p>
+                  <p class=" text-sm text-gray-600">Partner acquisition & relationship management</p>
+                </li>
+                <li class=" lg:text-xl md:text-lg text-base">
+                  <p class=" text-base font-medium mb-2">Cultural Intelligence</p>
+                  <p class=" text-sm text-gray-600">Cross-cultural negotiation & team leadership</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="border-t lg:mb-8 mb-6 lg:pt-8 pt-6">
+            <div class="relative overflow-hidden">
+
+              <div class="absolute conector top-[12px] md:left-2.5 left-[13px] bottom-0 w-px bg-[#1a56db]"></div>
+              <ul class="space-y-3 list-disc pl-7 marker:text-[#1a56db]">
+                <li class=" lg:text-xl md:text-lg text-base">
+                  <p class=" text-base font-medium mb-3">Business Development Executive Consultant</p>
+                  <p class=" text-sm text-gray-600 mb-3">GSConsultancy</p>
+                  <p class=" text-sm text-gray-600 mb-3">2019 - Present</p>
+                </li>
+              </ul>
+              <ul class="space-y-3 list-disc pl-7 marker:text-[#1a56db]">
+                <li class=" lg:text-xl md:text-lg text-base">
+                  <p class=" text-base font-medium mb-3">Board of Directors</p>
+                  <p class=" text-sm text-gray-600 mb-3">Mileutis Ltd.</p>
+                  <p class=" text-sm text-gray-600">2018 - Present</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="lg:mb-10 md:mb-10 mb-8 lg:pb-3">
+
+            <h4 class="font-bold text-lg mb-4 primary-blue">Recognition</h4>
+            <div class="grid grid-cols-1 gap-6">
+              <ul class="space-y-3 list-disc pl-7 marker:text-[#1a56db]">
+                <li class=" lg:text-xl md:text-lg text-base">
+                  <p class=" text-base font-medium mb-2">“Most Promising Under 40”</p>
+                  <p class=" text-sm text-gray-600">Selected by TheMarker as one of Israel’s "Most Promising Under
+                    40"
+                    (2012)</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="rounded-lg bg-white p-6 lg:p-8">
+            <blockquote class="italic text-gray-600 lg:text-xl text-lg">
+              "Success in global markets requires more than just a strong product or service—it demands a deep
+              understanding of cultural nuances and the ability to build trust across borders."
+              <footer class="font-medium mt-2 lg:text-xl text-lg text-end">— Gadi Sznajder</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us -->
+  <section id="contact" class="py-8 md:py-15 lg:py-24">
+    <div class="container">
+      <div class="w-32 md:w-52 h-1 md:h-2 bg-primary-blue mx-auto mb-3 md:mb-5 rounded"></div>
+      <h2 class=" text-xl sm:text-2xl md:text-3xl lg:text-5xl font-bold font-bold text-center lg:mb-20 md:mb-15 mb-8">
+        Contact <span class="text-blue-600">Us</span></h2>
+
+      <div class="flex flex-col lg:flex-row bg-[#eff6ff]">
+        <div class="lg:w-1/2 text-white p-8 relative overflow-hidden"
+          style="background-image: url('./assets/contact-us.png'); background-size: cover; background-position: center;">
+          <!-- Overlay -->
+          <div class="absolute inset-0 h-[75%]"
+            style="background: linear-gradient(0deg, rgba(3, 60, 168, 0) 0%, rgba(0, 45, 131, 0.59) 59%, rgba(0, 45, 131, 1) 87%); z-index: 0;">
+          </div>
+
+          <!-- Content -->
+          <div class="relative z-10">
+            <h3 class=" text-2xl font-bold mb-4 md:mb-8">Get In Touch</h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:gap-10 gap-5 items-start">
+              <div class="flex">
+                <i class="fas fa-phone mr-4 text-xl"></i>
+                <div>
+                  <p class=" text-base font-medium">+1 (212) 555-7890</p>
+                  <p class=" text-xs mb-0">
+                    (Also available on WhatsApp)</p>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-envelope mr-4 text-xl"></i>
+                <p class=" text-base font-medium">info@gsconsultancy.org</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <div class="lg:w-1/2 container lg:py-24 md:py-15 py-8">
+          <form id="contact-form" class="lg:px-8">
+            <div class="mb-4">
+              <label for="name" class="block text-base text-gray-700 font-medium mb-2">Full Name <star
+                  class="text-[#F45555]">*</star></label>
+              <input type="text" id="name" name="name"
+                class="w-full px-4 py-2 border border-gray-300 lg:text-md text-sm rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+            </div>
+
+            <div class="mb-4">
+              <label for="email" class="block text-base text-gray-700 font-medium mb-2">Email <star
+                  class="text-[#F45555]">*</star></label>
+              <input type="email" id="email" name="email"
+                class="w-full px-4 py-2 border border-gray-300 lg:text-md text-sm rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+            </div>
+
+            <div class="mb-4">
+              <label for="phn_no" class="block text-base text-gray-700 font-medium mb-2">Phone Number</label>
+              <input type="text" id="phn_no" name="phn_no"
+                class="w-full px-4 py-2 border border-gray-300 lg:text-md text-sm rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+            </div>
+
+            <div class="mb-4">
+              <label for="subject" class="block text-base text-gray-700 font-medium mb-2">Subject <star
+                  class="text-[#F45555]">*</star></label>
+              <input type="text" id="subject" name="subject"
+                class="w-full px-4 py-2 border lg:text-md text-sm border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+            </div>
+
+            <div class="mb-6">
+              <label for="message" class="block text-base text-gray-700 font-medium mb-2">Message <star
+                  class="text-[#F45555]">*</star></label>
+              <textarea id="message" name="message" rows="4"
+                class="w-full px-4 py-2 border lg:text-md text-sm border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-[linear-gradient(135deg,_#1a56db,_#3b82f6)] hover:bg-[linear-gradient(135deg,_#3b82f6,_#1a56db)] 
+          text-white px-4 py-2 rounded 
+          lg:text-md text-sm font-medium 
+          transition duration-800 ease-in 
+          hover:-translate-y-[4px]
+          hover:shadow-lg">Send
+              Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#020C3D] text-white pt-12 pb-6">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between mb-8">
+        <div class="">
+          <h3 class=" text-xl font-bold mb-4"><span class="primary-blue">GS</span>Consultancy</h3>
+          <p class=" max-w-s text-gray-300">Turning Cultural Complexity into Bussiness Advantage</p>
+        </div>
+
+        <!-- <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+          <div>
+            <h4 class="font-bold mb-4">Quick Links</h4>
+            <ul class="space-y-2 text-gray-300">
+              <li><a href="#" class="hover:text-white">Home</a></li>
+              <li><a href="#about" class="hover:text-white">About</a></li>
+              <li><a href="#services" class="hover:text-white">Services</a></li>
+              <li><a href="#framework" class="hover:text-white">Framework</a></li>
+              <li><a href="#contact" class="hover:text-white">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-bold mb-4">Services</h4>
+            <ul class="space-y-2 text-gray-300">
+              <li><a href="#" class="hover:text-white">Cultural Due Diligence</a></li>
+              <li><a href="#" class="hover:text-white">Team Alignment</a></li>
+              <li><a href="#" class="hover:text-white">Expansion Strategy</a></li>
+              <li><a href="#" class="hover:text-white">Training Programs</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-bold mb-4">Connect</h4>
+            <div class="flex space-x-4">
+              <a href="#" class="hover:text-white">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="#" class="hover:text-white">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="hover:text-white">
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a href="#" class="hover:text-white">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div> -->
+      </div>
+
+      <div class="border-t border-white pt-6 md:mt-8 mt-6 flex flex-col md:flex-row justify-between items-center">
+        <p class="text-gray-300 text-sm p_copy">© 2025 GS Consultancy. All rights reserved.</p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+          <a href="#" class="text-gray-300 text-sm hover:text-white">Privacy Policy</a>
+          <a href="#" class="text-gray-300 text-sm hover:text-white">Terms of Service</a>
+          <a href="#" class="text-gray-300 text-sm hover:text-white">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <a href="#" id="back-to-top"
+   class="fixed bottom-7 right-7 w-[50px] h-[50px] back-to-top
+          bg-[linear-gradient(135deg,_#1a56db,_#3b82f6)] hover:bg-[linear-gradient(135deg,_#3b82f6,_#1a56db)] 
+          text-white rounded-full 
+          flex justify-center items-center 
+          text-xl shadow-md transition duration-800 ease-in 
+          hover:-translate-y-[4px]
+          hover:shadow-lg 
+          z-[999]">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
